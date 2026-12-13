@@ -229,7 +229,7 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<b><a href="https://t.me/Pixell_Pulse">{file_name}</a></b>\n\n<b>⚜️ Powered By : <a href="https://t.me/Durgesh_9ty">[ 𝐁𝕌𝐆ℍ𝐂ℍ𝐈 ]</a></b>"""
+    CAPTION = """<b><a href="https://t.me/Pixell_Pulse">{file_name}</a></b>\n\n<b>⚜️ Powered By : <a href="https://t.me/Durgesh_9ty">ᕲᑘᖇᘜᘿSᕼ</a></b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
